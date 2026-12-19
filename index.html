@@ -5,9 +5,22 @@
   <meta name="google-site-verification" content="fL6CK7LRFJbbcxfEP63y5nFJFiWhSe-U5yDn9Vk08Gk" />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Digital Elevate helps businesses strengthen their online presence through professional website design, local search visibility, and digital growth solutions.">
+  <meta name="description" content="Digital Elevate builds fast, mobile-friendly websites for Indianapolis small businesses, plus Google Business Profile setup and local search help. Call 317-498-4591.">
   <meta name="theme-color" content="#081426">
-  <title>Digital Elevate | Build. Grow. Elevate.</title>
+  <title>Digital Elevate | Website Design for Indianapolis Small Businesses</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Digital Elevate",
+    "url": "https://digitalelevateus.com",
+    "telephone": "+1-317-498-4591",
+    "email": "digitalelevateus@gmail.com",
+    "description": "Website design, Google Business Profile setup, and local search for Indianapolis small businesses.",
+    "areaServed": ["Indianapolis", "Carmel", "Fishers", "Greenwood", "Avon"],
+    "address": { "@type": "PostalAddress", "addressLocality": "Indianapolis", "addressRegion": "IN", "addressCountry": "US" }
+  }
+  </script>
 
   <style>
     :root {
@@ -328,6 +341,28 @@
       margin-bottom: 15px;
     }
 
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .work-item {
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      overflow: hidden;
+      background: #0d1d33;
+    }
+
+    .work-item img { display: block; width: 100%; height: auto; }
+    .work-item div { padding: 18px 20px 20px; }
+    .work-item .tag { margin-bottom: 8px; }
+    .work-item h3 { margin: 0 0 4px; font-size: 17px; }
+    .work-item p { margin: 0; color: var(--muted); font-size: 13px; }
+
+    .contact-actions { display: flex; flex-wrap: wrap; gap: 13px; }
+
     .about-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -403,7 +438,7 @@
       .hero { min-height: 620px; }
       .hero:after { right: -330px; opacity: .6; }
       section { padding: 76px 0; }
-      .services-grid, .approach-grid, .about-grid {
+      .services-grid, .approach-grid, .about-grid, .work-grid {
         grid-template-columns: 1fr;
         gap: 24px;
       }
@@ -432,7 +467,7 @@
           <a href="#about">About</a>
         </div>
 
-        <a class="nav-cta" href="#contact">Let's Talk <span>↗</span></a>
+        <a class="nav-cta" href="tel:+13174984591">Call 317-498-4591</a>
       </nav>
     </div>
   </header>
@@ -441,23 +476,23 @@
     <section class="hero" id="home">
       <div class="wrap">
         <div class="hero-content">
-          <div class="eyebrow">Digital Elevate · Build · Grow · Elevate</div>
+          <div class="eyebrow">Website Design · Indianapolis, IN</div>
 
           <h1>Your Business.<br><span>Ready for More.</span></h1>
 
           <p>
-            Your online presence should do more than look good.
-            We help businesses build credibility, get discovered,
-            and create better digital experiences for their customers.
+            Digital Elevate builds fast, mobile-friendly websites for
+            Indianapolis small businesses and helps you get found on Google.
+            Most sites go live in 48 hours.
           </p>
 
           <div class="actions">
-            <a class="btn" href="#contact">Let's Grow Your Business <span>↗</span></a>
-            <a class="btn secondary" href="#services">Explore Our Services</a>
+            <a class="btn" href="tel:+13174984591">Call 317-498-4591 <span>↗</span></a>
+            <a class="btn secondary" href="#work">See Sample Work</a>
           </div>
 
           <div class="trustline">
-            Clear strategy. Thoughtful design. Practical digital solutions.
+            Owner-operated in Indianapolis. You work directly with the person building your site.
           </div>
         </div>
       </div>
@@ -577,25 +612,48 @@
           <div class="eyebrow">Our work</div>
           <h2>Good design should have a purpose.</h2>
           <p>
-            Explore our sample website work and see the kind of
-            clear, modern experience we aim to create for businesses.
-            Our portfolio will grow as projects are completed.
+            Sample designs showing the kind of clean, mobile-friendly
+            sites we build for local service businesses.
           </p>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-item">
+            <img src="images/sample-lawn-care.jpg" alt="Sample website design for a lawn care and snow removal company, shown on a laptop and phone" loading="lazy">
+            <div>
+              <span class="tag">Sample design</span>
+              <h3>Lawn care &amp; snow removal</h3>
+              <p>Seasonal services, free quote form, and a one-tap call button.</p>
+            </div>
+          </article>
+          <article class="work-item">
+            <img src="images/sample-barber-beauty.jpg" alt="Sample website design for a barber and beauty salon, shown on a laptop and phone" loading="lazy">
+            <div>
+              <span class="tag">Sample design</span>
+              <h3>Barber &amp; beauty salon</h3>
+              <p>Full service menu, hours, and appointment requests.</p>
+            </div>
+          </article>
+          <article class="work-item">
+            <img src="images/sample-tree-service.jpg" alt="Sample website design for a tree service company, shown on a laptop and phone" loading="lazy">
+            <div>
+              <span class="tag">Sample design</span>
+              <h3>Tree service</h3>
+              <p>Clear services, storm-response message, and free estimates.</p>
+            </div>
+          </article>
         </div>
 
         <div class="work-card">
           <div>
-            <span class="tag">Sample project</span>
-            <h3>See what a refreshed website could look like.</h3>
+            <h3>Want one like this for your business?</h3>
             <p>
-              A sample concept created to demonstrate our design
-              approach. Interested in a similar experience for
-              your business? Let's talk about your goals.
+              Call or text and we'll talk through what your site needs.
             </p>
           </div>
 
-          <a class="btn secondary" href="#contact">
-            Discuss a Project <span>↗</span>
+          <a class="btn secondary" href="tel:+13174984591">
+            Call 317-498-4591 <span>↗</span>
           </a>
         </div>
       </div>
@@ -611,8 +669,8 @@
           <div class="eyebrow">About Digital Elevate</div>
           <h2>Built around helping businesses move forward.</h2>
           <p>
-            Digital Elevate is a digital growth agency focused on
-            helping businesses strengthen their online presence.
+            Digital Elevate is an Indianapolis web design business
+            focused on helping local businesses strengthen their online presence.
             We bring together website development and practical
             digital solutions to help businesses take their next step.
           </p>
@@ -632,14 +690,15 @@
           <h2>Let's build something that moves your business forward.</h2>
           <p>
             Tell us about your business and what you'd like to improve.
-            We'll start with a conversation and explore what makes
-            sense for your goals.
+            Call or text 317-498-4591, or send an email.
+            Serving Indianapolis, Carmel, Fishers, Greenwood, Avon, and surrounding areas.
           </p>
         </div>
 
-        <a class="btn" href="mailto:digitalelevateus@gmail.com?subject=Digital%20Elevate%20Project%20Inquiry">
-          Start a Conversation <span>↗</span>
-        </a>
+        <div class="contact-actions">
+          <a class="btn" href="tel:+13174984591">Call 317-498-4591 <span>↗</span></a>
+          <a class="btn secondary" href="mailto:digitalelevateus@gmail.com?subject=Digital%20Elevate%20Project%20Inquiry">Email Us</a>
+        </div>
       </div>
     </section>
   </main>
@@ -648,10 +707,11 @@
     <div class="wrap footer-inner">
       <div>
         <strong>DIGITAL ELEVATE</strong>
-        <span> · Build. Grow. Elevate.</span>
+        <span> · Indianapolis, IN · <a href="tel:+13174984591">317-498-4591</a></span>
       </div>
-      <div>© 2026 Digital Elevate LLC. All rights reserved. <id="year"></span> </div>
-    </div>  </footer>
+      <div>© <span id="year">2026</span> Digital Elevate LLC. All rights reserved.</div>
+    </div>
+  </footer>
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
